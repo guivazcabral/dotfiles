@@ -133,6 +133,7 @@ install_brew_packages() {
     karabiner-elements
     nikitabobko/tap/aerospace
     openlogi
+    vorssaint
   )
   brew install --cask ${casks[@]}
 }

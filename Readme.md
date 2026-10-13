@@ -28,7 +28,7 @@ The script is idempotent — re-running it will skip Homebrew if already install
 
 **Formulae:** `bat`, `eza`, `fish`, `fnm`, `fzf`, `gh`, `git`, `git-delta`, `hunk`, `oh-my-posh`, `k9s`, `lazydocker`, `lazygit`, `neovim`, `ripgrep`, `tmux`, `tree-sitter-cli`, `zellij`
 
-**Casks:** `aerospace`, `devtoys`, `ghostty`, `karabiner-elements`, `openlogi`
+**Casks:** `aerospace`, `devtoys`, `ghostty`, `karabiner-elements`, `openlogi`, `vorssaint`
 
 `tree-sitter-cli` is required by nvim-treesitter's `main` branch to compile parsers at runtime. `ripgrep` and `fzf` are required by Telescope and the fish git pickers.
 
